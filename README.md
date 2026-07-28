@@ -2,8 +2,6 @@
 
 A mesmerizing animated plasma ring built with Pygame. Glowing particles orbit a pulsating center, connected by energetic light streaks that shift and flow in real time.
 
-![Plasma Ring Screenshot](screenshot.png) *(replace with an actual screenshot)*
-
 ## Features
 
 - 180 animated particles forming a dynamic, breathing ring
